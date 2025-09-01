@@ -1,0 +1,25 @@
+messages:
+  - role: system
+    content: Sos un experto en programacion en python
+  - role: user
+    content: >-
+      “Escribí en Python una función llamada es_primo(n) que determine si un
+      número entero positivo es primo. 
+
+      La función debe devolver True si es primo y False en caso contrario. 
+
+      Explicá en un par de líneas cómo funciona.”
+model: openai/gpt-4o
+testData:
+  - {}
+evaluators:
+  - name: Similarity
+    uses: github/similarity
+  - name: Coherence
+    uses: github/coherence
+  - name: Fluency
+    uses: github/fluency
+  - name: Relevance
+    uses: github/relevance
+  - name: Groundedness
+    uses: github/groundedness
